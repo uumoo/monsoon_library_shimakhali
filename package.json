@@ -1,0 +1,1 @@
+{ "name": "monsoon-library", "version": "1.0.0", "private": true, "description": "A cosy 3D mystery in a small riverside town in Bangladesh", "type": "module", "scripts": { "start": "npx --yes http-server -p 8080 -c-1 .", "test": "node --test" }, "license": "MIT" }
