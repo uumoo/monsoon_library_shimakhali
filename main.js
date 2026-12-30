@@ -1,4 +1,4 @@
-import * as T from "../vendor/three.min.js";
+import * as T from "./three.min.js";
 import { World } from "./world.js";
 import { Story, fresh, clean, PEOPLE, PAGES, BOOKS, CLUES, FRIENDS } from "./story.js";
 import { makeBody, move } from "./body.js";

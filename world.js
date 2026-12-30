@@ -1,5 +1,5 @@
 // The town you see: ground, water, sky, houses, trees, rain and light.
-import * as T from "../vendor/three.min.js";
+import * as T from "./three.min.js";
 import { P, POND, ISLAND, WATER, LILIES, LAMPS, SOLIDS, VILLAGERS, STALLS, BRIDGE, ground, pathNear } from "./places.js";
 import { Batch, G, part, paint, toon, canvas, corners, rng, col, INK } from "./toon.js";
 import { person, cat, BEASTS, CAST, animate, outfits } from "./actors.js";

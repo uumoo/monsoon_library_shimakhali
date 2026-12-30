@@ -1,5 +1,5 @@
 // Small tools for the drawn look: flat steps of light, ink outlines, and one big mesh for everything that never moves.
-import * as T from "../vendor/three.min.js";
+import * as T from "./three.min.js";
 const steps = new T.DataTexture(new Uint8Array([118, 176, 255, 255]), 4, 1, T.RedFormat); steps.minFilter = steps.magFilter = T.NearestFilter; steps.needsUpdate = true;
 export const col = c => new T.Color(c);
 export const toon = (o = {}) => new T.MeshToonMaterial({ gradientMap: steps, ...o });

@@ -4,12 +4,12 @@ A cosy 3D mystery that runs in the browser, in Bangla and English.
 
 A storm has scattered twelve pages of a handwritten nature book across Shimakhali (সীমাখালী), a market town on the Chitra River in Magura, Bangladesh. Nobody knows who wrote it. Uma reads, talks and gathers clues. Her cat Muri climbs roofs, crosses lily pads and talks to animals.
 
-![Shimakhali bazaar, on the way to the river](docs/bazar.png)
+![Shimakhali bazaar, on the way to the river](bazar.png)
 
 | | |
 |---|---|
-| ![Title](docs/title.png) | ![The way up to the Chitra bridge](docs/bridge.png) |
-| ![The river ghat at dusk](docs/ghat.png) | |
+| ![Title](title.png) | ![The way up to the Chitra bridge](bridge.png) |
+| ![The river ghat at dusk](ghat.png) | |
 
 ## Ways to play
 
@@ -47,14 +47,14 @@ Opening `index.html` directly from a folder does not work, because browsers bloc
 
 | File | What it does |
 |---|---|
-| `js/story.js` | The story, puzzles and dialogue in both languages. It draws nothing, so it can be tested alone |
-| `js/places.js` | Where everything stands, what is solid, how high the ground is |
-| `js/body.js` | Walking, jumping and collisions |
-| `js/world.js` | The town, sky, water, weather and light |
-| `js/actors.js` | People and animals built from simple shapes |
-| `js/toon.js` | The flat light and ink outlines |
-| `js/link.js` | The direct link between two devices |
-| `js/sound.js` | Music, rain and effects, made live |
+| `story.js` | The story, puzzles and dialogue in both languages. It draws nothing, so it can be tested alone |
+| `places.js` | Where everything stands, what is solid, how high the ground is |
+| `body.js` | Walking, jumping and collisions |
+| `world.js` | The town, sky, water, weather and light |
+| `actors.js` | People and animals built from simple shapes |
+| `toon.js` | The flat light and ink outlines |
+| `link.js` | The direct link between two devices |
+| `sound.js` | Music, rain and effects, made live |
 
 `npm test` plays the whole story to both endings, reloads the save after every step, and searches the map to prove that each character can reach everything meant for them, and nothing that is not.
 

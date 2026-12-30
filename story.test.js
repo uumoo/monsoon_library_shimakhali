@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { Story, fresh, clean, PAGES, BOOKS, CLUES, FRIENDS, PEOPLE } from "../js/story.js";
-import { makeBody, move, free, floor } from "../js/body.js";
-import { P, SOLIDS, LILIES, ground, WATER } from "../js/places.js";
+import { Story, fresh, clean, PAGES, BOOKS, CLUES, FRIENDS, PEOPLE } from "./story.js";
+import { makeBody, move, free, floor } from "./body.js";
+import { P, SOLIDS, LILIES, ground, WATER } from "./places.js";
 
 const isText = t => t && typeof t.en === "string" && typeof t.bn === "string" && (t.en === "" || (t.en.trim() && t.bn.trim()));
 // Talks to the end, checking each line, and picks answers with "pick"

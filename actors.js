@@ -1,5 +1,5 @@
 // People and animals, built from simple shapes. Everything faces +z.
-import * as T from "../vendor/three.min.js";
+import * as T from "./three.min.js";
 import { G, part, canvas, toon } from "./toon.js";
 const grp = (x = 0, y = 0, z = 0) => { const g = new T.Group(); g.position.set(x, y, z); return g; };
 const faces = {};
